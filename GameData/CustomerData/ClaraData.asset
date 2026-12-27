@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67c56b1fd80b4174cb1dd639a69b5eb2, type: 3}
+  m_Name: ClaraData
+  m_EditorClassIdentifier: 
+  customerName: Clara
+  Prefab: {fileID: 2387054182894111902, guid: c1a7bc60bf49f734c9eaf1a814771432, type: 3}
+  allergies: 
+  likedIngredients: 0200000006000000
+  dislikedIngredients: 
