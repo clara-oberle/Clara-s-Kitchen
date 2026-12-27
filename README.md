@@ -41,4 +41,11 @@ The game features a tutorial, two difficulty levels, and a save/load system.
 
 ---
 
-**Project report:** [Game Description Document (PDF)](docs/Game-Description-Document.pdf)
+## Project Documentation
+
+- **Game Design Document:** Initial concept, story, gameplay and art direction.
+- **Game Description Document:** Final game features, mechanics and technical implementation.
+
+[Read Game Design Document (PDF)](docs/Clara%27s%20Kitchen%20-%20Game%20Design%20Document.pdf)
+
+[Read Game Description Document (PDF)](docs/Clara%27s%20Kitchen%20-%20Game%20Description%20Document.pdf)
