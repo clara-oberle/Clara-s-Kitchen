@@ -10,15 +10,25 @@ El juego incluye un tutorial, dos niveles de dificultad y un sistema de guardado
 
 ### Gameplay
 
-
 ### Capturas
+**Pantalla de inicio:**
+![Splash Screen](Screenshots/SplashScreen2.png)
 
+**Menú principal:**
+![Main menu](Screenshots/MainMenu.png)
+
+**Cocina con ingredientes, electrodomésticos, jugador y cliente:**
+![Kitchen](Screenshots/Kitchen.png)
+
+**Jardín con manzanos, melocotoneros y zanahorias:** 
+![Garden](Screenshots/Garden.png)
+
+**Gato bebiendo leche:**
+![Cat](Screenshots/Cat.png)
 
 ### Tecnologías
-
 - Unity 6
 - C#
-
 ---
 
 ## English
@@ -29,13 +39,24 @@ The game features a tutorial, two difficulty levels, and a save/load system.
 
 ### Gameplay
 
-
 ### Screenshots
 
+**Splash Screen:**
+![Splash Screen](Screenshots/SplashScreen2.png)
 
+**Main menu:**
+![Main menu](Screenshots/MainMenu.png)
+
+**Kitchen with ingredients, appliances, player and client:**
+![Kitchen](Screenshots/Kitchen.png)
+
+**Garden with apple tree, peach tree and carrots:**
+![Garden](Screenshots/Garden.png)
+
+**Cat drinking milk:**
+![Cat](Screenshots/Cat.png)
 
 ### Technologies
-
 - Unity 6
 - C#
 
