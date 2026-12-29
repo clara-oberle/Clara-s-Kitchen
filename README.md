@@ -9,6 +9,7 @@
 El juego incluye un tutorial, dos niveles de dificultad y un sistema de guardado y carga de partidas.
 
 ### Gameplay
+[![Watch Gameplay](https://img.youtube.com/vi/vz_U8yFfR9Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=vz_U8yFfR9Y)
 
 ### Capturas
 **Pantalla de inicio:**
@@ -38,6 +39,7 @@ El juego incluye un tutorial, dos niveles de dificultad y un sistema de guardado
 The game features a tutorial, two difficulty levels, and a save/load system.
 
 ### Gameplay
+[![Watch Gameplay](https://img.youtube.com/vi/vz_U8yFfR9Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=vz_U8yFfR9Y)
 
 ### Screenshots
 
